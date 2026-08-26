@@ -51,7 +51,6 @@
       font-weight: 600;
     }
 
-
     /* =====================================================
        HEADER
     ===================================================== */
@@ -59,17 +58,12 @@
     .header {
       width: 100%;
       background: var(--white);
-
       border-bottom: 5px solid var(--abk-yellow);
-
       padding: 18px 6%;
-
       display: flex;
       align-items: center;
       justify-content: space-between;
-
       gap: 24px;
-
       box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
     }
 
@@ -91,7 +85,6 @@
       display: block;
     }
 
-
     /* =====================================================
        MAIN PAGE
     ===================================================== */
@@ -99,10 +92,8 @@
     .container {
       width: 92%;
       max-width: 1300px;
-
       margin: 35px auto 50px;
     }
-
 
     /* =====================================================
        WELCOME SECTION
@@ -115,450 +106,288 @@
 
     .welcome h2 {
       color: var(--abk-blue);
-
       font-size: 21pt;
-
       margin-bottom: 8px;
     }
 
     .welcome-description {
       color: var(--light-text);
-
       font-size: 12pt;
-
       line-height: 1.5;
     }
-
 
     /* =====================================================
        PMOD HEAD ACCESS NOTE
     ===================================================== */
 
     .access-note {
-
       max-width: 900px;
-
       margin: 16px auto 0;
-
       padding: 12px 20px;
-
       background: #F0F9F4;
-
       color: var(--tqm-green);
-
       border: 1px solid #A7D8BC;
-
       border-left: 5px solid var(--tqm-green);
       border-right: 5px solid var(--tqm-green);
-
       border-radius: 8px;
-
       font-size: 12pt;
       font-weight: bold;
-
       line-height: 1.5;
     }
-
 
     /* =====================================================
        TQM VISUAL BANNER
     ===================================================== */
 
     .tqm-banner {
-
       width: 100%;
-
       margin: 28px auto 32px;
-
       background: var(--white);
-
       border: 1px solid #BCD7EA;
-
       border-radius: 14px;
-
       overflow: hidden;
-
       box-shadow: 0 5px 18px rgba(0, 0, 0, 0.07);
     }
 
     .tqm-banner img {
-
       width: 100%;
-
       height: auto;
-
       display: block;
-
       object-fit: cover;
     }
-
 
     /* =====================================================
        DASHBOARD GRID
     ===================================================== */
 
     .dashboard-grid {
-
       display: grid;
-
       grid-template-columns: repeat(2, 1fr);
-
       gap: 28px;
-
       align-items: stretch;
     }
-
 
     /* =====================================================
        DASHBOARD CARDS
     ===================================================== */
 
     .dashboard-card {
-
       background: var(--white);
-
       min-height: 350px;
-
       padding: 30px;
-
       border-radius: 14px;
-
       border-top: 5px solid var(--abk-yellow);
-
       box-shadow: 0 5px 18px rgba(0, 0, 0, 0.08);
-
       display: flex;
-
       flex-direction: column;
-
       justify-content: space-between;
-
       transition:
         transform 0.2s ease,
         box-shadow 0.2s ease;
     }
 
-
     .dashboard-card:hover {
-
       transform: translateY(-4px);
-
       box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
     }
-
 
     /* =====================================================
        DASHBOARD HEADER
     ===================================================== */
 
     .dashboard-title-area {
-
       display: flex;
-
       align-items: center;
-
       gap: 15px;
-
       margin-bottom: 18px;
     }
 
-
     .dashboard-icon {
-
       width: 60px;
       height: 60px;
-
       min-width: 60px;
-
       border-radius: 50%;
-
       background: #EAF4FA;
-
       display: flex;
-
       align-items: center;
-
       justify-content: center;
-
       font-size: 28px;
-
       color: var(--abk-blue);
     }
-
 
     .dashboard-card h3 {
-
       color: var(--abk-blue);
-
       font-size: 18pt;
-
       margin: 0;
     }
-
 
     /* =====================================================
        DASHBOARD DESCRIPTION
     ===================================================== */
 
     .dashboard-description {
-
       color: var(--light-text);
-
       line-height: 1.6;
-
       margin-bottom: 20px;
     }
-
 
     /* =====================================================
        DASHBOARD OWNERSHIP
     ===================================================== */
 
     .dashboard-owner {
-
       background: #F5F9FC;
-
       border: 1px solid #D4E5F0;
-
       border-left: 4px solid var(--abk-yellow);
-
       padding: 14px 16px;
-
       margin-bottom: 24px;
-
       border-radius: 7px;
-
       line-height: 1.65;
     }
 
-
     .dashboard-owner strong {
-
       color: var(--abk-blue);
     }
 
-
     .owner-name {
-
       color: #333;
-
       font-weight: 600;
     }
-
 
     /* =====================================================
        VIEW DASHBOARD BUTTON
     ===================================================== */
 
     .dashboard-button {
-
       width: 100%;
-
       border: none;
-
       border-radius: 8px;
-
       padding: 14px 18px;
-
       background: var(--abk-blue);
-
       color: var(--white);
-
       cursor: pointer;
-
       font-family: "Tw Cen MT", Arial, sans-serif;
-
       font-size: 12pt;
-
       font-weight: 600;
-
       transition:
         background 0.2s ease,
         transform 0.2s ease;
     }
 
-
     .dashboard-button:hover {
-
       background: var(--abk-dark-blue);
-
       transform: translateY(-1px);
     }
-
 
     /* =====================================================
        POWER BI VIEWER
     ===================================================== */
 
     #viewerPage {
-
       display: none;
-
       position: fixed;
-
       inset: 0;
-
       width: 100vw;
-
       height: 100vh;
-
       background: var(--white);
-
       z-index: 9999;
     }
-
 
     /* =====================================================
        POWER BI VIEWER TOOLBAR
     ===================================================== */
 
     .viewer-toolbar {
-
       height: 68px;
-
       background: var(--white);
-
       border-bottom: 5px solid var(--abk-yellow);
-
       display: grid;
-
       grid-template-columns: 220px 1fr 220px;
-
       align-items: center;
-
       padding: 0 18px;
-
       box-shadow: 0 2px 8px rgba(0, 0, 0, 0.10);
-
       position: relative;
-
       z-index: 10000;
     }
-
 
     /* =====================================================
        BACK BUTTON
     ===================================================== */
 
     .back-button {
-
       justify-self: start;
-
       border: none;
-
       border-radius: 7px;
-
       padding: 10px 16px;
-
       background: var(--abk-blue);
-
       color: var(--white);
-
       cursor: pointer;
-
       font-family: "Tw Cen MT", Arial, sans-serif;
-
       font-size: 12pt;
-
       font-weight: 600;
     }
 
-
     .back-button:hover {
-
       background: var(--abk-dark-blue);
     }
-
 
     /* =====================================================
        VIEWER TITLE
     ===================================================== */
 
     #viewerTitle {
-
       justify-self: center;
-
       color: var(--abk-blue);
-
       font-size: 18pt;
-
       font-weight: 600;
-
       text-align: center;
     }
-
 
     /* =====================================================
        VIEWER LOGO
     ===================================================== */
 
     .viewer-logo {
-
       justify-self: end;
-
       height: 46px;
-
       width: auto;
-
       object-fit: contain;
     }
-
 
     /* =====================================================
        POWER BI REPORT CONTAINER
     ===================================================== */
 
     #reportContainer {
-
       position: absolute;
-
       top: 68px;
-
       left: 0;
-
       width: 100%;
-
       height: calc(100vh - 68px);
-
       background: var(--white);
-
       overflow: hidden;
     }
 
-
     #reportContainer iframe {
-
       width: 100%;
-
       height: 100%;
-
       border: 0;
-
       display: block;
     }
-
 
     /* =====================================================
        FOOTER
     ===================================================== */
 
     footer {
-
       margin-top: 60px;
-
       padding: 18px;
-
       background: var(--abk-blue);
-
       color: var(--white);
-
       text-align: center;
-
       border-top: 5px solid var(--abk-yellow);
-
       line-height: 1.5;
     }
-
 
     /* =====================================================
        TABLET / MOBILE
@@ -567,110 +396,72 @@
     @media (max-width: 800px) {
 
       .dashboard-grid {
-
         grid-template-columns: 1fr;
       }
 
-
       .header {
-
         padding: 15px 5%;
       }
 
-
       .header-text h1 {
-
         font-size: 18pt;
       }
 
-
       .header-text p {
-
         font-size: 10.5pt;
       }
 
-
       .abk-logo {
-
         height: 50px;
       }
 
-
       .container {
-
         width: 94%;
-
         margin-top: 25px;
       }
 
-
       .welcome h2 {
-
         font-size: 18pt;
       }
 
-
       .access-note {
-
         font-size: 11pt;
-
         padding: 10px 14px;
       }
 
-
       .tqm-banner {
-
         margin-top: 22px;
-
         margin-bottom: 25px;
       }
 
-
       .dashboard-card {
-
         min-height: auto;
-
         padding: 24px;
       }
 
-
       .dashboard-icon {
-
         width: 50px;
-
         height: 50px;
-
         min-width: 50px;
-
         font-size: 23px;
       }
 
-
       .dashboard-card h3 {
-
         font-size: 16pt;
       }
 
-
       .viewer-toolbar {
-
         grid-template-columns: auto 1fr auto;
-
         padding: 0 10px;
       }
 
-
       #viewerTitle {
-
         display: none;
       }
 
-
       .viewer-logo {
-
         height: 36px;
       }
-
     }
 
   </style>
@@ -712,7 +503,6 @@
   </header>
 
 
-
   <!-- =====================================================
        HOME PAGE
   ====================================================== -->
@@ -752,7 +542,6 @@
     </section>
 
 
-
     <!-- =================================================
          TQM VISUAL BANNER
     ================================================== -->
@@ -765,7 +554,6 @@
       />
 
     </section>
-
 
 
     <!-- =================================================
@@ -835,7 +623,6 @@
         </button>
 
       </div>
-
 
 
       <!-- ===============================================
@@ -921,7 +708,6 @@
   </main>
 
 
-
   <!-- =====================================================
        POWER BI VIEWER
   ====================================================== -->
@@ -942,13 +728,11 @@
       </button>
 
 
-
       <div id="viewerTitle">
 
         Dashboard
 
       </div>
-
 
 
       <img
@@ -961,12 +745,10 @@
     </div>
 
 
-
     <div id="reportContainer"></div>
 
 
   </section>
-
 
 
   <!-- =====================================================
@@ -982,7 +764,6 @@
     Al Ahli Bank of Kuwait – Egypt
 
   </footer>
-
 
 
   <!-- =====================================================
@@ -1025,7 +806,6 @@
       },
 
 
-
       /* ===============================================
          PMO CAPEX DASHBOARD
       ================================================ */
@@ -1039,7 +819,7 @@
 
           "https://app.powerbi.com/reportEmbed" +
 
-          "?reportId=79074060-1d39-4bce-80ff-0c074e65da7d" +
+          "?reportId=400ce990-f34a-4b9f-bba2-7f5d65d0477d" +
 
           "&autoAuth=true" +
 
@@ -1052,7 +832,6 @@
       }
 
     };
-
 
 
     /* =====================================================
@@ -1077,7 +856,6 @@
       }
 
 
-
       /* -----------------------------------------------
          HIDE LANDING PAGE
       ------------------------------------------------ */
@@ -1097,7 +875,6 @@
         .style.display = "none";
 
 
-
       /* -----------------------------------------------
          SHOW POWER BI VIEWER
       ------------------------------------------------ */
@@ -1107,7 +884,6 @@
         .style.display = "block";
 
 
-
       /* -----------------------------------------------
          SET DASHBOARD TITLE
       ------------------------------------------------ */
@@ -1115,7 +891,6 @@
       document
         .getElementById("viewerTitle")
         .textContent = reportInfo.title;
-
 
 
       /* -----------------------------------------------
@@ -1147,7 +922,6 @@
       `;
 
 
-
       /* -----------------------------------------------
          PREVENT BACKGROUND SCROLLING
       ------------------------------------------------ */
@@ -1159,7 +933,6 @@
       window.scrollTo(0, 0);
 
     }
-
 
 
     /* =====================================================
@@ -1176,13 +949,11 @@
         .innerHTML = "";
 
 
-
       /* Hide viewer */
 
       document
         .getElementById("viewerPage")
         .style.display = "none";
-
 
 
       /* Restore header */
@@ -1192,13 +963,11 @@
         .style.display = "flex";
 
 
-
       /* Restore landing page */
 
       document
         .getElementById("homePage")
         .style.display = "block";
-
 
 
       /* Restore footer */
@@ -1208,18 +977,15 @@
         .style.display = "block";
 
 
-
       /* Restore page scrolling */
 
       document.body.style.overflow =
         "auto";
 
 
-
       window.scrollTo(0, 0);
 
     }
-
 
 
     /* =====================================================
